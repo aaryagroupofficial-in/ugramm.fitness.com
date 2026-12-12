@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://www.ugrammfitness.com/</loc>
+    <lastmod>2026-12-11</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>1.0</priority>
+    <image:image><image:loc>https://www.ugrammfitness.com/assets/img/gym/functional-zone-1600.webp</image:loc><image:title>Functional training zone at Ugramm Fitness, KR Puram</image:title></image:image>
+    <image:image><image:loc>https://www.ugrammfitness.com/assets/img/gym/strength-floor-1600.webp</image:loc><image:title>Strength machine floor at Ugramm Fitness</image:title></image:image>
+    <image:image><image:loc>https://www.ugrammfitness.com/assets/img/gym/cardio-zone-1600.webp</image:loc><image:title>Cardio zone at Ugramm Fitness</image:title></image:image>
+    <image:image><image:loc>https://www.ugrammfitness.com/assets/img/gym/power-rack-1600.webp</image:loc><image:title>Power rack and barbell area at Ugramm Fitness</image:title></image:image>
+    <image:image><image:loc>https://www.ugrammfitness.com/assets/img/gym/free-weights-1600.webp</image:loc><image:title>Free weights area at Ugramm Fitness</image:title></image:image>
+  </url>
+</urlset>
